@@ -1,0 +1,13 @@
+{
+  "name": "kengyew-pm",
+  "owner": {
+    "name": "kengyewhoe"
+  },
+  "plugins": [
+    {
+      "name": "pm-toolkit",
+      "source": ".",
+      "description": "Company-agnostic PM toolkit: framework-driven skills for research, PRDs, prototypes, prioritization, experiments, business cases and more."
+    }
+  ]
+}

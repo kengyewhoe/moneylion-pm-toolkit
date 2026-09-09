@@ -1,0 +1,16 @@
+{
+  "name": "pm-toolkit",
+  "version": "1.0.0",
+  "description": "Company-agnostic PM toolkit: interactive, framework-driven skills for research, PRDs, prototypes, prioritization, experiments, business cases and more. Build project context once via a questionnaire, then every skill uses it.",
+  "author": {
+    "name": "kengyewhoe"
+  },
+  "keywords": [
+    "product-management",
+    "prd",
+    "research",
+    "experiment",
+    "prioritization",
+    "business-case"
+  ]
+}
